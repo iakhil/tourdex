@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Tourdex",
+    "slug": "tourdex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "tourdex",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tourdex.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Tourdex uses your location to identify landmarks more accurately."
+      }
+    },
+    "android": {
+      "package": "com.tourdex.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#DDF45B"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Tourdex to scan buildings and monuments",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Tourdex to use your location for more accurate landmark matches"
+        }
+      ]
+    ]
+  }
+}
