@@ -4,7 +4,7 @@ Tourdex is a React Native field guide that turns the camera into a Pokédex for 
 
 ## What is included
 
-- Expo SDK 57 React Native app for iOS and Android
+- Expo SDK 54 React Native app for iOS and Android, compatible with the current Expo Go store app
 - Camera-first landmark scanner with optional location context
 - OpenAI Responses API vision integration with strict structured output
 - Secure local Node API so the OpenAI key never ships in the app
